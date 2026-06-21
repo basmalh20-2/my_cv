@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>contact</title>
+        <style>
+            *{
+                color: white;
+                box-sizing: border-box;
+                text-decoration: none;
+                border: none;
+                font-family: 'Gill Sans','Gill Sans MT',Calibri, 'Trebuchet MS',sans-serif;
+            }
+            html{
+                font-size: 62.5%;
+            }
+            body{
+                background-image: linear-gradient(to left, black , rgb(168, 31, 31));
+            }
+            #con{
+                font-weight: 500;
+                font-size: medium;
+                padding-left: 30px;
+                }
+            header{
+                margin-top: 20px;
+                top: 0;
+                left: 0;
+                width: 100%;
+                padding: 1rem 9%;
+                background-color: transparent;
+                filter: drop-shadow(10px);
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                z-index: 100;
+                position: fixed;
+                }
+            .logo{
+                color:black;
+                font-weight: 800;
+                cursor: pointer;
+                transition: 0.5s ease;
+                font-size: 3rem;
+                }
+            .logo:hover{
+                transform: scale(1.1);
+                }
+            nav a{
+                color:white;
+                margin-left: 4rem ;
+                font-weight: 500;
+                transition: 0.3s ease;
+                border-bottom: 3px solid transparent;
+                font-size: 1.8rem;
+                }
+            nav a :hover{
+                font-weight: 500;
+                transition: 0.3s ease;
+                border-bottom: 3px solid transparent;
+                transform: scale(1.1);
+                }
+            nav a:hover,
+            nav a.active{
+                border-bottom: 3px solid;
+                color: red ;
+                }
+            .menu-icon {
+                font-size: 3rem;
+                color: aqua;
+                cursor: pointer;
+                display: none;
+                }
+            #menu-toggle:checked ~ .menu {
+                display: block;
+                }
+            @media(max-width: 955px){
+                nav{
+                    display: none;
+                    top: 20px;
+                    right: 0;
+                    width: 40%;
+                    border-left: 3px solid red;
+                    border-bottom: 3px solid red;
+                    border-bottom-left-radius: 2rem ;
+                    padding: 1rem solid;
+                    border-top-left-radius: 2rem;
+                    border-top: 3px solid red;
+                    background-color: #161616;
+                    position: absolute;
+                    }
+                nav.active{
+                    display: block;
+                    }
+                nav a {
+                    font-size: 2rem;
+                    margin: 3rem;
+                    display: block;
+                    }
+                nav a:hover,
+                nav a.active{
+                    border-radius: 0.5rem;
+                    border-bottom: 0.5rem solid red;
+                    padding: 1rem;
+                    }
+                .menu-icon {
+                    display: block;
+                    }
+                }
+            .word{
+                margin-left: 30px; 
+                margin-top: 100px;
+                font-size: 20px;
+                }
+        </style>
+    </head>
+    <body>
+        <header>
+            <input type="checkbox" id="menu-toggle" style="display: none;">
+            <label for="menu-toggle" class="logo">Basmalh</label>
+            <nav class="menu">
+                <a href="the project.html" >HOME</a>
+                <a href="skills.html">SKILLS</a>
+                <a href="education.html">EDUCATION</a>
+                <a href="experience.html">EXPERIENCE</a>
+                <a href="#" class="active">CONTACT</a>
+            </nav>
+        </header>
+        <p class="word">If you liked my work you can contact me right now:</p>
+        <a id="con" href="tel:01092560540">MY PHONE NUMBER</a>
+        <br>
+        <a id="con" href="milto: bsmltmkhtar404@gmail.com"> MY EMAIL</a>
+    </body>
+</html>
